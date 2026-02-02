@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+# Project and IDE
+/cmake-build-debug/
+/.idea
+/build/
+coin_game_cpp
+coin_game_cpp.exe
